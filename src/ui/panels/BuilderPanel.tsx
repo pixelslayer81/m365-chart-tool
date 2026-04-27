@@ -303,6 +303,10 @@ const SHAPE_PRESET_ALTERNATING: BuilderBoxConfig = {
   graphShowSecondaryGridLines: false,
   graphShowCategories: true,
   graphShowYLabels: true,
+  graphSecondaryGridLineCount: 5,
+  graphBarStrokeColor: '#1C7844',
+  graphBarStrokeWidth: 1,
+  graphBarFillColor: '#1C7844',
 };
 
 const SHAPE_PRESET_SALES_DATA: BuilderBoxConfig = {
@@ -408,6 +412,10 @@ const SHAPE_PRESET_SALES_DATA: BuilderBoxConfig = {
   graphShowSecondaryGridLines: false,
   graphShowCategories: true,
   graphShowYLabels: true,
+  graphSecondaryGridLineCount: 5,
+  graphBarStrokeColor: '#1C7844',
+  graphBarStrokeWidth: 1,
+  graphBarFillColor: '#1C7844',
 };
 
 const SHAPE_PRESET_BASE: BuilderBoxConfig = {
@@ -588,6 +596,10 @@ const SHAPE_PRESET_BAR_CHART: BuilderBoxConfig = {
   graphShowSecondaryGridLines: false,
   graphShowCategories: true,
   graphShowYLabels: true,
+  graphSecondaryGridLineCount: 5,
+  graphBarStrokeColor: '#1C7844',
+  graphBarStrokeWidth: 1,
+  graphBarFillColor: '#1C7844',
 };
 
 const BUILT_IN_SHAPE_PRESETS: { name: string; config: BuilderBoxConfig }[] = [
