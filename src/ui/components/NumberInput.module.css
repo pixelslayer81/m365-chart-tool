@@ -1,0 +1,27 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.label {
+  font-size: 12px;
+  color: var(--text-tertiary, #757575);
+  font-weight: 500;
+}
+.input {
+  padding: 8px 10px;
+  border: 1px solid var(--border-default, #E0E0E0);
+  border-radius: var(--radius-md, 6px);
+  font-size: 13px;
+  width: 80px;
+  font-family: var(--font-primary);
+  transition: all var(--transition-normal);
+}
+.input:hover {
+  border-color: var(--gray-400, #BDBDBD);
+}
+.input:focus {
+  outline: none;
+  border-color: var(--green-600);
+  box-shadow: var(--shadow-focus);
+}

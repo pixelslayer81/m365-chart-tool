@@ -1,0 +1,12 @@
+.editor {
+  width: 100%;
+  padding: 4px 6px;
+  border: 2px solid var(--green-600);
+  border-radius: var(--radius-xs, 2px);
+  font-size: 12px;
+  font-family: var(--font-primary);
+  outline: none;
+  background: var(--surface-0, #FFFFFF);
+  box-sizing: border-box;
+  box-shadow: var(--shadow-focus);
+}

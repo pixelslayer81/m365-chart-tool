@@ -1,0 +1,82 @@
+.panel {
+  /* container provides 16px padding */
+}
+.title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green-900);
+}
+.gridWrapper {
+  overflow: auto;
+  max-height: calc(100vh - 200px);
+  border: 1px solid var(--border-default, #E0E0E0);
+  border-radius: var(--radius-lg, 8px);
+  box-shadow: var(--shadow-xs);
+}
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+  font-family: var(--font-primary);
+}
+.cornerCell {
+  width: 28px;
+  background: var(--green-700);
+  border: 1px solid var(--green-800);
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 3;
+}
+.headerCell {
+  background: var(--green-700);
+  color: #FFFFFF;
+  font-weight: 600;
+  padding: 4px 8px;
+  text-align: center;
+  border: 1px solid var(--green-800);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  min-width: 60px;
+}
+.rowNum {
+  background: var(--surface-2, #F5F5F5);
+  color: var(--text-tertiary, #757575);
+  font-size: 10px;
+  text-align: center;
+  padding: 2px 4px;
+  border: 1px solid var(--border-default, #E0E0E0);
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  width: 28px;
+}
+.cell {
+  padding: 0;
+  border: 1px solid var(--border-default, #E0E0E0);
+  height: 26px;
+  min-width: 60px;
+  cursor: cell;
+  position: relative;
+  transition: background var(--transition-fast);
+}
+.cell:hover {
+  background: var(--green-50);
+}
+.selected {
+  outline: 2px solid var(--green-700);
+  outline-offset: -2px;
+  background: var(--green-50);
+  z-index: 1;
+}
+.cellValue {
+  display: block;
+  padding: 4px 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}

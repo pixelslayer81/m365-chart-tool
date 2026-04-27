@@ -1,0 +1,21 @@
+.swatch {
+  border: 2px solid transparent;
+  border-radius: var(--radius-sm, 4px);
+  cursor: pointer;
+  padding: 0;
+  transition: all var(--transition-normal);
+}
+.swatch:hover {
+  border-color: var(--green-700);
+  transform: scale(1.15);
+  box-shadow: var(--shadow-sm);
+}
+.swatch:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+.selected {
+  border-color: var(--green-800);
+  box-shadow: 0 0 0 2px var(--green-100);
+  transform: scale(1.1);
+}

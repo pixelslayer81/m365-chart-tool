@@ -1,0 +1,100 @@
+.panel {
+  /* container provides 16px padding */
+}
+.title {
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green-900);
+}
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.fieldLabel {
+  font-size: 12px;
+  color: var(--text-tertiary, #757575);
+  font-weight: 500;
+}
+.input {
+  padding: 8px 10px;
+  border: 1px solid var(--border-default, #E0E0E0);
+  border-radius: var(--radius-md, 6px);
+  font-size: 13px;
+  font-family: var(--font-primary);
+  transition: all var(--transition-normal);
+}
+.input:hover {
+  border-color: var(--gray-400, #BDBDBD);
+}
+.input:focus {
+  outline: none;
+  border-color: var(--green-600);
+  box-shadow: var(--shadow-focus);
+}
+.exportBtn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  border: none;
+  border-radius: var(--radius-lg, 8px);
+  background: #1B5E20;
+  color: #69F0AE;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-primary);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+}
+.exportBtn:hover:not(:disabled) {
+  transform: translateY(-0.5px);
+  box-shadow: var(--shadow-md);
+  filter: brightness(1.05);
+}
+.exportBtn:active:not(:disabled) {
+  transform: translateY(0.5px);
+  box-shadow: none;
+}
+.exportBtn:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+.exportBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+.spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #FFFFFF;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+.lastExport {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--green-800);
+  background: var(--green-50);
+  border-radius: var(--radius-full, 9999px);
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}

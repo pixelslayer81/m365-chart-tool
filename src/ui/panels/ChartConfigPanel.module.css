@@ -1,0 +1,110 @@
+.panel {
+  /* container provides 16px padding */
+}
+.title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green-900);
+}
+.chartList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+.chartItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border: 1px solid var(--border-default, #E0E0E0);
+  border-radius: var(--radius-lg, 8px);
+  cursor: pointer;
+  font-size: 12px;
+  transition: all var(--transition-normal);
+}
+.chartItem:hover {
+  background: var(--green-50);
+}
+.active {
+  background: var(--green-50);
+  border-color: var(--green-400);
+  box-shadow: 0 0 0 1px var(--green-400);
+}
+.chartLabel {
+  font-weight: 500;
+  color: var(--text-primary, #212121);
+}
+.removeBtn {
+  background: none;
+  border: none;
+  color: var(--text-tertiary, #9E9E9E);
+  cursor: pointer;
+  font-size: 16px;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm, 4px);
+  line-height: 1;
+  transition: all var(--transition-normal);
+}
+.removeBtn:hover {
+  color: var(--red-500, #EF4444);
+  background: var(--red-50, #FEF2F2);
+}
+.addBtn {
+  padding: 8px 10px;
+  border: 1px dashed var(--green-600);
+  border-radius: var(--radius-lg, 8px);
+  background: transparent;
+  color: var(--green-600);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all var(--transition-normal);
+}
+.addBtn:hover {
+  background: var(--green-50);
+}
+.addBtn:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+.config {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle, #EEEEEE);
+  animation: fadeIn 150ms ease;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.fieldLabel {
+  font-size: 12px;
+  color: var(--text-tertiary, #757575);
+  font-weight: 500;
+}
+.input {
+  padding: 8px 10px;
+  border: 1px solid var(--border-default, #E0E0E0);
+  border-radius: var(--radius-md, 6px);
+  font-size: 13px;
+  font-family: var(--font-primary);
+  transition: all var(--transition-normal);
+}
+.input:hover {
+  border-color: var(--gray-400, #BDBDBD);
+}
+.input:focus {
+  outline: none;
+  border-color: var(--green-600);
+  box-shadow: var(--shadow-focus);
+}
+.toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

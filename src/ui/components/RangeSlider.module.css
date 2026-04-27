@@ -1,0 +1,99 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary, #616161);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.range {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: var(--radius-full, 9999px);
+  background: linear-gradient(
+    to right,
+    var(--green-600) 0%,
+    var(--green-600) var(--pct, 50%),
+    var(--gray-200, #EEEEEE) var(--pct, 50%),
+    var(--gray-200, #EEEEEE) 100%
+  );
+  outline: none;
+  cursor: pointer;
+}
+
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--green-600);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform var(--transition-fast, 100ms ease);
+}
+
+.range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--green-600);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.range:focus-visible {
+  outline: var(--focus-ring-width, 2px) solid var(--focus-ring-color, var(--green-600));
+  outline-offset: var(--focus-ring-offset, 2px);
+}
+
+.value {
+  min-width: 48px;
+  text-align: right;
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary, #212121);
+  cursor: pointer;
+}
+
+.value:hover {
+  color: var(--green-600);
+  text-decoration: underline;
+}
+
+.valueInput {
+  width: 56px;
+  text-align: right;
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary, #212121);
+  border: 1px solid var(--green-600);
+  border-radius: var(--radius-sm, 4px);
+  padding: 1px 4px;
+  outline: none;
+  background: var(--surface-0, #FFFFFF);
+}
+
+.valueInput:focus {
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.2);
+}

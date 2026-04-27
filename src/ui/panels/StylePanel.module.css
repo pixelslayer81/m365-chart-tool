@@ -1,0 +1,68 @@
+.panel {
+  /* container provides 16px padding */
+}
+.title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green-900);
+}
+.section {
+  margin-bottom: 14px;
+}
+.sectionTitle {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-tertiary, #757575);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.textControls {
+  display: flex;
+  gap: 4px;
+}
+.styleBtn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-default, #E0E0E0);
+  border-radius: var(--radius-md, 6px);
+  background: var(--surface-0, #FFFFFF);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--font-primary);
+  transition: all var(--transition-normal);
+}
+.styleBtn:hover {
+  background: var(--green-50);
+  border-color: var(--green-400);
+}
+.styleBtn:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+.active {
+  background: var(--green-700);
+  color: #FFFFFF;
+  border-color: var(--green-700);
+}
+.swatchGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.hint {
+  font-size: 13px;
+  color: var(--text-tertiary, #9E9E9E);
+  font-style: italic;
+  text-align: center;
+}
